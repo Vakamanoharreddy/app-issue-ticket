@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AeroBridge Things IOT PVT LTD Support - Premium Issue Ticket Portal</title>
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheet link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- Main Container -->
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="app-sidebar">
+      <div class="sidebar-brand">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <span class="brand-text">Bridge Things IOT PVT LTD</span>
+      </div>
+
+      <!-- Navigation menus depending on user role -->
+      <nav class="sidebar-nav">
+        <!-- Customer Nav Group -->
+        <div class="nav-group active" id="nav-customer">
+          <div class="nav-group-title">Customer Portal</div>
+          <a href="#" class="nav-link active" data-view="customer-dashboard">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+            <span>Dashboard</span>
+          </a>
+          <a href="#" class="nav-link" data-view="customer-new-ticket">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            <span>Create Ticket</span>
+          </a>
+          <a href="#" class="nav-link" data-view="customer-tickets">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            <span>My Tickets</span>
+          </a>
+          <a href="#" class="nav-link" data-view="knowledge-base">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <span>Knowledge Base</span>
+          </a>
+        </div>
+
+        <!-- Agent Nav Group -->
+        <div class="nav-group" id="nav-agent">
+          <div class="nav-group-title">Agent Portal</div>
+          <a href="#" class="nav-link" data-view="agent-dashboard">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+            <span>My Queue</span>
+          </a>
+          <a href="#" class="nav-link" data-view="agent-performance">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            <span>Performance & SLA</span>
+          </a>
+        </div>
+
+        <!-- Admin Nav Group -->
+        <div class="nav-group" id="nav-admin">
+          <div class="nav-group-title">Admin Settings</div>
+          <a href="#" class="nav-link" data-view="admin-panel">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Control Panel</span>
+          </a>
+          <a href="#" class="nav-link" data-view="admin-audit-logs">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            <span>Audit Trails</span>
+          </a>
+        </div>
+      </nav>
+
+      <!-- Sidebar Footer User Account Info -->
+      <div class="sidebar-user">
+        <div class="user-avatar" id="sidebar-avatar">C</div>
+        <div class="user-info">
+          <div class="user-name" id="sidebar-username">Sarah Jenkins</div>
+          <div class="user-role" id="sidebar-userrole">Customer</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content wrapper -->
+    <main class="app-main">
+      
+      <!-- Top Header -->
+      <header class="app-header">
+        <div class="header-search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" placeholder="Search tickets, FAQs, knowledge..." id="global-search-input">
+        </div>
+        
+        <div class="header-actions">
+          
+          <!-- Multilingual selector -->
+          <div class="language-selector">
+            <select id="lang-select">
+              <option value="en">English</option>
+              <option value="es">🇪🇸 Español</option>
+              <option value="de">🇩🇪 Deutsch</option>
+              <option value="fr">🇫🇷 Français</option>
+            </select>
+          </div>
+
+          <!-- Active Role Selector (Very important for testing all parts of SPA) -->
+          <div class="role-selector-container">
+            <span class="role-selector-label">Role Switcher:</span>
+            <select id="role-select" class="role-select">
+              <option value="customer">Customer</option>
+              <option value="agent">Support Agent</option>
+              <option value="admin">Administrator</option>
+            </select>
+          </div>
+
+          <!-- Theme Toggle -->
+          <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Theme">
+            <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+
+          <button class="btn btn-secondary" id="logout-btn">Logout</button>
+
+          <!-- Notifications Center Dropdown trigger -->
+          <div class="notification-trigger" id="notif-trigger">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            <span class="notification-badge" id="notif-badge-count">3</span>
+            
+            <!-- Dropdown panel -->
+            <div class="notification-dropdown" id="notif-dropdown">
+              <div class="notif-header">
+                <h3>Notifications Center</h3>
+                <button id="clear-notifs-btn">Clear All</button>
+              </div>
+              <div class="notif-list" id="notif-list-container">
+                <!-- Loaded dynamically -->
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </header>
+
+      <!-- Dynamic Content Views -->
+      <div class="content-view-container">
+
+        <!-- LOGIN VIEW -->
+        <section class="content-view active" id="view-login">
+          <div class="login-shell">
+            <div id="auth-step-credentials" class="auth-step auth-step-active login-card">
+              <div class="login-brand">
+                <div class="logo-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div>
+                  <span class="brand-text">Bridge Things IOT PVT LTD</span>
+                  <p class="brand-subtitle">Secure portal access for all users</p>
+                </div>
+              </div>
+
+              <div class="login-copy">
+                <h1>Sign in to your account</h1>
+                <p>Use your registered email address or username. Strong password validation and CAPTCHA protect your session.</p>
+              </div>
+
+              <div class="auth-feedback" id="login-feedback"></div>
+
+              <form id="login-form" class="auth-form">
+                <div class="form-group">
+                  <label for="login-identity">Email or Username</label>
+                  <input type="text" id="login-identity" placeholder="yourname or name@example.com" autocomplete="username">
+                  <span class="input-helper">Enter the email or username linked to your Bridge Things IOT PVT LTD account.</span>
+                </div>
+
+                <div class="form-group password-group">
+                  <label for="login-password">Password</label>
+                  <div class="password-input-wrapper">
+                    <input type="password" id="login-password" placeholder="Enter your password" autocomplete="current-password">
+                    <button type="button" class="toggle-password" id="toggle-password-btn">Show</button>
+                  </div>
+                  <span class="input-helper">Minimum 8 chars, one uppercase, one number, and one special character.</span>
+                </div>
+
+                <div class="form-options-row">
+                  <label class="checkbox-label"><input type="checkbox" id="remember-me"> Remember me</label>
+                  <button type="button" class="link-button" id="forgot-password-link">Forgot password?</button>
+                </div>
+
+                <div class="captcha-group hidden" id="captcha-section">
+                  <label for="captcha-answer">Captcha challenge: <span id="captcha-challenge"></span></label>
+                  <input type="text" id="captcha-answer" placeholder="Enter captcha answer">
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Login</button>
+              </form>
+
+              <div class="separator"><span>or continue with</span></div>
+
+              <div class="social-login-grid">
+                <button class="social-login-btn" id="social-google"><img src="https://www.svgrepo.com/show/374909/google.svg" alt="Google">Google</button>
+                <button class="social-login-btn" id="social-github"><img src="https://www.svgrepo.com/show/374793/github.svg" alt="GitHub">GitHub</button>
+                <button class="social-login-btn" id="social-microsoft"><img src="https://www.svgrepo.com/show/374833/microsoft.svg" alt="Microsoft">Microsoft</button>
+              </div>
+
+              <div class="login-footer">
+                <p>New to Bridge Things IOT PVT LTD? <a href="#" id="register-link">Create an account</a></p>
+              </div>
+            </div>
+
+            <aside class="login-support-panel">
+              <h3>Access & security</h3>
+              <p>Secure login is enforced with encrypted session handling, strong password validation, optional remember-me, and a secure login flow.</p>
+              <div class="support-chip">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a7 7 0 0 0-7 7v4a7 7 0 0 0 7 7 7 7 0 0 0 7-7V8a7 7 0 0 0-7-7z"/><path d="M8 11h8"/></svg>
+                <span>Password reset via email</span>
+              </div>
+              <div class="support-chip">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20l9-5-9-5-9 5 9 5z"/><path d="M12 12l9-5-9-5-9 5 9 5z"/></svg>
+                <span>Session timeout and secure login flow</span>
+              </div>
+            </aside>
+          </div>
+
+          <div class="auth-step auth-step-hidden" id="auth-step-reset">
+            <div class="login-card">
+              <div class="login-copy">
+                <h1>Reset your password</h1>
+                <p>Enter the email address associated with your account and we’ll send password reset instructions.</p>
+              </div>
+              <div class="auth-feedback" id="reset-feedback"></div>
+              <form id="reset-form" class="auth-form">
+                <div class="form-group">
+                  <label for="reset-email">Registered email</label>
+                  <input type="text" id="reset-email" placeholder="you@example.com" autocomplete="email">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Send reset instructions</button>
+              </form>
+              <div class="form-options-row">
+                <button type="button" class="link-button" id="return-login-link">Back to sign in</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-view" id="view-register">
+          <div class="login-shell">
+            <div class="login-card">
+              <div class="login-brand">
+                <div class="logo-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div>
+                  <span class="brand-text">Bridge Things IOT PVT LTD</span>
+                  <p class="brand-subtitle">Create a new secure account</p>
+                </div>
+              </div>
+
+              <div class="login-copy">
+                <h1>Register for Bridge Things IOT PVT LTD</h1>
+                <p>Create your new access credentials and get immediate support access.</p>
+              </div>
+
+              <div class="auth-feedback" id="register-feedback"></div>
+              <form id="register-form" class="auth-form">
+                <div class="form-group">
+                  <label for="register-username">Username</label>
+                  <input type="text" id="register-username" placeholder="Choose a username" autocomplete="username">
+                </div>
+                <div class="form-group">
+                  <label for="register-email">Email address</label>
+                  <input type="email" id="register-email" placeholder="you@example.com" autocomplete="email">
+                </div>
+                <div class="form-group">
+                  <label for="register-password">Password</label>
+                  <input type="password" id="register-password" placeholder="Create a strong password" autocomplete="new-password">
+                </div>
+                <div class="form-group">
+                  <label for="register-confirm-password">Confirm password</label>
+                  <input type="password" id="register-confirm-password" placeholder="Repeat your password" autocomplete="new-password">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Register</button>
+              </form>
+
+              <div class="form-options-row">
+                <button type="button" class="link-button" id="return-login-from-register-link">Already have an account?</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 1. CUSTOMER DASHBOARD VIEW -->
+        <section class="content-view" id="view-customer-dashboard">
+          <div class="welcome-banner">
+            <div class="welcome-text">
+              <h1>Welcome back, <span class="user-highlight-name">Bridge things</span>!</h1>
+              <p>Need support? Create a ticket, search FAQs, or chat with our automated agent assistant.</p>
+            </div>
+            <button class="btn btn-primary" onclick="switchView('customer-new-ticket')">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              Submit New Ticket
+            </button>
+          </div>
+
+          <!-- Customer Quick Analytics -->
+          <div class="analytics-grid">
+            <div class="analytic-card glow-blue">
+              <div class="card-icon blue">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              </div>
+              <div class="card-details">
+                <span class="metric-value" id="cust-open-count">0</span>
+                <span class="metric-label">Open Tickets</span>
+              </div>
+            </div>
+            <div class="analytic-card glow-green">
+              <div class="card-icon green">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <div class="card-details">
+                <span class="metric-value" id="cust-resolved-count">0</span>
+                <span class="metric-label">Resolved Issues</span>
+              </div>
+            </div>
+            <div class="analytic-card glow-purple">
+              <div class="card-icon purple">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <div class="card-details">
+                <span class="metric-value" id="cust-replies-count">0</span>
+                <span class="metric-label">Awaiting Your Reply</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Tickets list -->
+          <div class="dashboard-section-header">
+            <h2>Recent Tickets</h2>
+            <a href="#" class="view-all-link" onclick="switchView('customer-tickets')">View All Tickets</a>
+          </div>
+          <div class="card-table-container">
+            <table class="data-table" id="customer-recent-tickets-table">
+              <thead>
+                <tr>
+                  <th>Ticket #</th>
+                  <th>Subject</th>
+                  <th>Category</th>
+                  <th>Priority</th>
+                  <th>Status</th>
+                  <th>Last Updated</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Loaded dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 2. CUSTOMER CREATE TICKET VIEW -->
+        <section class="content-view" id="view-customer-new-ticket">
+          <div class="view-header">
+            <h2>Create New Support Ticket</h2>
+            <p>Describe your issue and we'll route it to the right specialist instantly.</p>
+          </div>
+
+          <div class="form-split-layout">
+            <!-- Left: Form -->
+            <form id="new-ticket-form" class="form-container">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="ticket-title">Issue Title / Subject *</label>
+                  <input type="text" id="ticket-title" placeholder="Brief summary of the issue" required>
+                  <span class="input-subtitle">Start typing to see suggested KB articles on the right.</span>
+                </div>
+              </div>
+
+              <div class="form-row col-2">
+                <div class="form-group">
+                  <label for="ticket-category">Category *</label>
+                  <select id="ticket-category" required>
+                    <option value="">Select a Category</option>
+                    <option value="Billing & Payments">Billing & Payments</option>
+                    <option value="Technical Support">Technical Support</option>
+                    <option value="Account Access">Account Access</option>
+                    <option value="Product Feedback">Product Feedback</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="ticket-priority">Priority *</label>
+                  <select id="ticket-priority" required>
+                    <option value="Low">Low</option>
+                    <option value="Medium" selected>Medium</option>
+                    <option value="High">High</option>
+                    <option value="Critical">Critical</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="ticket-description">Detailed Description *</label>
+                <textarea id="ticket-description" rows="6" placeholder="Provide as much detail as possible to speed up resolution..." required></textarea>
+                
+                <!-- Advanced Voice Input Mock -->
+                <div class="voice-input-wrapper">
+                  <button type="button" class="btn btn-secondary btn-sm voice-btn" id="voice-record-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+                    <span>Voice to Ticket (Mock)</span>
+                  </button>
+                  <span id="voice-status-msg" class="voice-status"></span>
+                </div>
+              </div>
+
+              <!-- Attachments upload -->
+              <div class="form-group">
+                <label>Attachments</label>
+                <div class="file-upload-dropzone" id="file-dropzone">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  <p>Drag files here or <span class="browse-link">click to browse</span></p>
+                  <input type="file" id="ticket-file-input" multiple style="display:none">
+                </div>
+                <div class="selected-files-list" id="selected-files"></div>
+              </div>
+
+              <!-- AI categorization prediction preview -->
+              <div class="ai-prediction-panel" id="ai-prediction-panel" style="display:none">
+                <div class="ai-badge">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                  AeroAI Agent
+                </div>
+                <p>AI Categorization: <strong id="ai-pred-category">Technical Support</strong> (Confidence: <span id="ai-pred-conf">94%</span>)</p>
+                <p>Detected Sentiment: <span id="ai-pred-sentiment" class="sentiment-badge">Neutral</span></p>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Create Ticket</button>
+                <button type="button" class="btn btn-secondary" onclick="switchView('customer-dashboard')">Cancel</button>
+              </div>
+            </form>
+
+            <!-- Right: Real-time KB Suggestions -->
+            <div class="kb-suggestions-sidebar">
+              <div class="sidebar-header">
+                <h3>Recommended Articles</h3>
+                <p>These might solve your problem immediately without submitting a ticket:</p>
+              </div>
+              <div class="suggestions-list" id="suggested-kb-list">
+                <div class="no-suggestions">Type an issue title to load suggestions...</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. CUSTOMER MY TICKETS VIEW -->
+        <section class="content-view" id="view-customer-tickets">
+          <div class="view-header">
+            <h2>My Support Tickets</h2>
+            <p>Track statuses, read comments, and coordinate with assigned agents.</p>
+          </div>
+
+          <!-- Filters -->
+          <div class="filters-bar">
+            <div class="filter-group">
+              <label for="cust-filter-status">Status:</label>
+              <select id="cust-filter-status">
+                <option value="All">All Statuses</option>
+                <option value="Open">Open</option>
+                <option value="Assigned">Assigned</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Pending Customer Response">Pending Action</option>
+                <option value="Resolved">Resolved</option>
+                <option value="Closed">Closed</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="cust-filter-priority">Priority:</label>
+              <select id="cust-filter-priority">
+                <option value="All">All Priorities</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+                <option value="Critical">Critical</option>
+              </select>
+            </div>
+            <div class="filter-group-search">
+              <input type="text" id="cust-tickets-search" placeholder="Search my tickets...">
+            </div>
+          </div>
+
+          <div class="card-table-container">
+            <table class="data-table" id="customer-tickets-table">
+              <thead>
+                <tr>
+                  <th>Ticket #</th>
+                  <th>Subject</th>
+                  <th>Category</th>
+                  <th>Priority</th>
+                  <th>Status</th>
+                  <th>Created On</th>
+                  <th>Last Updated</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Loaded dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 4. KNOWLEDGE BASE VIEW -->
+        <section class="content-view" id="view-knowledge-base">
+          <div class="kb-banner">
+            <h1>Knowledge Base & Help Center</h1>
+            <p>Find articles, answers, and FAQs written by our experts.</p>
+            <div class="kb-search-container">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="text" id="kb-search-input" placeholder="Search by keywords (e.g. login, payment, billing)...">
+            </div>
+          </div>
+
+          <div class="kb-layout">
+            <!-- Left categories list -->
+            <div class="kb-categories-menu">
+              <h3>Categories</h3>
+              <a href="#" class="kb-cat-link active" data-cat="All">All Articles</a>
+              <a href="#" class="kb-cat-link" data-cat="Billing & Payments">Billing & Payments</a>
+              <a href="#" class="kb-cat-link" data-cat="Technical Support">Technical Support</a>
+              <a href="#" class="kb-cat-link" data-cat="Account Access">Account & Security</a>
+              <a href="#" class="kb-cat-link" data-cat="Product Features">Product Features</a>
+            </div>
+
+            <!-- Right articles list -->
+            <div class="kb-articles-content">
+              <div class="articles-grid" id="kb-articles-grid">
+                <!-- Dynamically loaded articles cards -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. AGENT DASHBOARD VIEW -->
+        <section class="content-view" id="view-agent-dashboard">
+          <div class="agent-welcome">
+            <div class="welcome-text">
+              <h1>Welcome to Agent Console, <span class="agent-name-highlight">Agent Smith</span>!</h1>
+              <p>Monitor queues, manage response SLAs, and handle unresolved tickets.</p>
+            </div>
+          </div>
+
+          <!-- Agent Dashboard Metrics -->
+          <div class="analytics-grid col-4">
+            <div class="analytic-card glow-red">
+              <div class="card-icon red">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              </div>
+              <div class="card-details">
+                <span class="metric-value" id="agent-assigned-count">0</span>
+                <span class="metric-label">Assigned to Me</span>
+              </div>
+            </div>
+            <div class="analytic-card glow-blue">
+              <div class="card-icon blue">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="10" y1="15" x2="14" y2="15"/><line x1="12" y1="9" x2="12" y2="13"/></svg>
+              </div>
+              <div class="card-details">
+                <span class="metric-value" id="agent-unassigned-count">0</span>
+                <span class="metric-label">Unassigned Queue</span>
+              </div>
+            </div>
+            <div class="analytic-card glow-yellow">
+              <div class="card-icon yellow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              </div>
+              <div class="card-details">
+                <span class="metric-value" id="agent-breach-count">0</span>
+                <span class="metric-label">SLA Breached / Near</span>
+              </div>
+            </div>
+            <div class="analytic-card glow-green">
+              <div class="card-icon green">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div class="card-details">
+                <span class="metric-value" id="agent-resolved-count">0</span>
+                <span class="metric-label">My Resolutions today</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Queue Control / Filter bar -->
+          <div class="queue-controls">
+            <div class="left-controls">
+              <button class="btn btn-secondary btn-sm active" id="btn-queue-assigned">Assigned to Me</button>
+              <button class="btn btn-secondary btn-sm" id="btn-queue-unassigned">All Unassigned</button>
+              <button class="btn btn-secondary btn-sm" id="btn-queue-all">All Active Tickets</button>
+            </div>
+            <div class="right-controls">
+              <select id="agent-filter-priority" class="select-sm">
+                <option value="All">All Priorities</option>
+                <option value="Critical">Critical</option>
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+              </select>
+              <select id="agent-filter-category" class="select-sm">
+                <option value="All">All Categories</option>
+                <option value="Billing & Payments">Billing & Payments</option>
+                <option value="Technical Support">Technical Support</option>
+                <option value="Account Access">Account Access</option>
+                <option value="Product Feedback">Product Feedback</option>
+              </select>
+              <input type="text" id="agent-search-queue" class="input-sm" placeholder="Search queue...">
+            </div>
+          </div>
+
+          <!-- Bulk actions panel -->
+          <div class="bulk-actions-panel" id="bulk-panel" style="display:none">
+            <span class="bulk-count"><span id="bulk-select-count">0</span> tickets selected</span>
+            <button class="btn btn-secondary btn-sm" id="bulk-assign-me">Assign to Me</button>
+            <button class="btn btn-secondary btn-sm" id="bulk-status-inprog">Set In Progress</button>
+            <button class="btn btn-secondary btn-sm" id="bulk-status-resolve">Resolve Selected</button>
+            <button class="btn btn-secondary btn-sm" id="bulk-close">Close Selected</button>
+            <button class="btn btn-danger btn-sm" id="bulk-cancel">Clear Selection</button>
+          </div>
+
+          <div class="card-table-container">
+            <table class="data-table" id="agent-queue-table">
+              <thead>
+                <tr>
+                  <th width="30"><input type="checkbox" id="bulk-select-all"></th>
+                  <th>Ticket #</th>
+                  <th>Subject</th>
+                  <th>Customer</th>
+                  <th>Priority</th>
+                  <th>SLA Timer</th>
+                  <th>Status</th>
+                  <th>Sentiment</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Loaded dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 6. AGENT PERFORMANCE & SLA VIEW -->
+        <section class="content-view" id="view-agent-performance">
+          <div class="view-header">
+            <h2>SLA Reporting & Analytics Dashboard</h2>
+            <p>Real-time analytics, Response Performance, Customer Satisfaction and Compliance Rates.</p>
+          </div>
+
+          <!-- Dashboard Charts & Analytics Grid -->
+          <div class="reports-grid">
+            
+            <!-- Column 1: Ticket volumes Open vs Closed -->
+            <div class="report-card">
+              <h3>Volume Summary: Open vs Closed</h3>
+              <div class="chart-container" id="volume-chart-container">
+                <!-- Custom SVG Graph drawn by JS -->
+              </div>
+              <div class="chart-legend">
+                <span class="legend-item"><span class="legend-color bg-blue"></span> Open Tickets</span>
+                <span class="legend-item"><span class="legend-color bg-green"></span> Closed Tickets</span>
+              </div>
+            </div>
+
+            <!-- Column 2: SLA compliance and CSAT -->
+            <div class="report-card">
+              <h3>Performance Indicators</h3>
+              <div class="kpi-grid">
+                <div class="kpi-box">
+                  <span class="kpi-val" id="kpi-compliance">92.5%</span>
+                  <span class="kpi-lbl">SLA Compliance Rate</span>
+                </div>
+                <div class="kpi-box">
+                  <span class="kpi-val" id="kpi-csat">4.6 ★</span>
+                  <span class="kpi-lbl">CSAT Rating</span>
+                </div>
+                <div class="kpi-box">
+                  <span class="kpi-val" id="kpi-nps">+64</span>
+                  <span class="kpi-lbl">Net Promoter Score (NPS)</span>
+                </div>
+                <div class="kpi-box">
+                  <span class="kpi-val" id="kpi-art">14m</span>
+                  <span class="kpi-lbl">Avg Response Time</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Column 3: Resolution Rate Trend -->
+            <div class="report-card wide">
+              <h3>Resolution Rate Over Categories</h3>
+              <div class="chart-container" id="category-chart-container">
+                <!-- Custom SVG category resolution bar chart -->
+              </div>
+            </div>
+
+            <!-- Column 4: Agent performance table -->
+            <div class="report-card wide">
+              <h3>Agent Performance Metrics</h3>
+              <table class="data-table card-table">
+                <thead>
+                  <tr>
+                    <th>Agent Name</th>
+                    <th>Tickets Handled</th>
+                    <th>Average Resolution Time</th>
+                    <th>SLA Compliance</th>
+                    <th>Satisfaction Score</th>
+                  </tr>
+                </thead>
+                <tbody id="agent-performance-tbody">
+                  <!-- Loaded dynamically -->
+                </tbody>
+              </table>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 7. ADMIN PANEL VIEW -->
+        <section class="content-view" id="view-admin-panel">
+          <div class="view-header">
+            <h2>Admin Control Center</h2>
+            <p>Configure routing automations, edit SLA response matrices, manage categories and activate accounts.</p>
+          </div>
+
+          <div class="admin-tabs">
+            <button class="admin-tab-btn active" data-admin-view="admin-tab-users">User Accounts</button>
+            <button class="admin-tab-btn" data-admin-view="admin-tab-sla">SLA Policy Config</button>
+            <button class="admin-tab-btn" data-admin-view="admin-tab-routing">Routing Rules</button>
+            <button class="admin-tab-btn" data-admin-view="admin-tab-system">System Settings</button>
+          </div>
+
+          <!-- Sub-views for Admin Panel -->
+          <div class="admin-tab-content-container">
+
+            <!-- Sub Tab: User Accounts -->
+            <div class="admin-tab-content active" id="admin-tab-users">
+              <div class="tab-header-actions">
+                <h3>System Users Database</h3>
+                <button class="btn btn-primary btn-sm" id="btn-admin-add-user">Add User</button>
+              </div>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Username</th>
+                    <th>Role</th>
+                    <th>Email</th>
+                    <th>Account Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-users-tbody">
+                  <!-- Loaded dynamically -->
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Sub Tab: SLA Policy Config -->
+            <div class="admin-tab-content" id="admin-tab-sla">
+              <h3>SLA Policies Config Matrix</h3>
+              <p>Configure response & resolution timers based on Ticket Priority levels. If breaches occur, alerts will fire and auto-escalation processes trigger.</p>
+              
+              <form id="admin-sla-form" class="form-container">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Priority Level</th>
+                      <th>First Response Target</th>
+                      <th>Resolution Target</th>
+                      <th>Escalation Action</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Critical</strong></td>
+                      <td><input type="number" class="input-sm sla-val" data-priority="Critical" data-type="response" value="15"> mins</td>
+                      <td><input type="number" class="input-sm sla-val" data-priority="Critical" data-type="resolve" value="60"> mins</td>
+                      <td>Escalate to Support Tier 3 & notify Lead</td>
+                    </tr>
+                    <tr>
+                      <td><strong>High</strong></td>
+                      <td><input type="number" class="input-sm sla-val" data-priority="High" data-type="response" value="60"> mins</td>
+                      <td><input type="number" class="input-sm sla-val" data-priority="High" data-type="resolve" value="240"> mins</td>
+                      <td>Escalate to Support Tier 2</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Medium</strong></td>
+                      <td><input type="number" class="input-sm sla-val" data-priority="Medium" data-type="response" value="120"> mins</td>
+                      <td><input type="number" class="input-sm sla-val" data-priority="Medium" data-type="resolve" value="480"> mins</td>
+                      <td>Re-assign to active agents</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Low</strong></td>
+                      <td><input type="number" class="input-sm sla-val" data-priority="Low" data-type="response" value="240"> mins</td>
+                      <td><input type="number" class="input-sm sla-val" data-priority="Low" data-type="resolve" value="1440"> mins</td>
+                      <td>None / Standard Queue</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <div class="form-actions mt-3">
+                  <button type="submit" class="btn btn-primary btn-sm">Save SLA Config</button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Sub Tab: Routing Rules -->
+            <div class="admin-tab-content" id="admin-tab-routing">
+              <h3>Rule-Based Routing Rules</h3>
+              <p>Set criteria for auto-assigning incoming support tickets to specific teams or agents.</p>
+              <div class="routing-list" id="routing-rules-list">
+                <!-- Dynamically populated routing rules -->
+              </div>
+              <button class="btn btn-secondary btn-sm" id="btn-add-routing-rule">+ Add New Rule</button>
+            </div>
+
+            <!-- Sub Tab: System Settings -->
+            <div class="admin-tab-content" id="admin-tab-system">
+              <h3>General Settings & Integrations</h3>
+              <div class="form-grid">
+                <div class="settings-card">
+                  <h4>Notification Channels</h4>
+                  <label class="toggle-control">
+                    <input type="checkbox" id="setting-email" checked>
+                    <span>Enable Email notifications</span>
+                  </label>
+                  <label class="toggle-control">
+                    <input type="checkbox" id="setting-sms" checked>
+                    <span>Enable SMS alerts (Mock)</span>
+                  </label>
+                  <label class="toggle-control">
+                    <input type="checkbox" id="setting-slack" checked>
+                    <span>Slack integration status (Connected)</span>
+                  </label>
+                  <label class="toggle-control">
+                    <input type="checkbox" id="setting-teams" checked>
+                    <span>Microsoft Teams integration (Connected)</span>
+                  </label>
+                  <div class="subsection-note">
+                    <span>Email notifications can be sent via configured SMTP when the server is running.</span>
+                  </div>
+                </div>
+
+                <div class="settings-card">
+                  <h4>Email Configuration</h4>
+                  <div class="form-group">
+                    <label>SMTP Server</label>
+                    <input type="text" id="smtp-server" placeholder="smtp.gmail.com" value="smtp.gmail.com">
+                  </div>
+                  <div class="form-group">
+                    <label>SMTP Port</label>
+                    <input type="number" id="smtp-port" placeholder="587" value="587">
+                  </div>
+                  <div class="form-group">
+                    <label>SMTP Username</label>
+                    <input type="email" id="smtp-username" placeholder="your.email@gmail.com">
+                  </div>
+                  <div class="form-group">
+                    <label>SMTP Password</label>
+                    <input type="password" id="smtp-password" placeholder="App password or service password">
+                  </div>
+                  <div class="form-group">
+                    <label>Sender Email</label>
+                    <input type="email" id="sender-email" placeholder="your.email@gmail.com">
+                  </div>
+                  <div class="form-group">
+                    <label>Default CC Recipients</label>
+                    <input type="text" id="smtp-cc-list" placeholder="admin@example.com,info@example.com">
+                  </div>
+                  <div class="form-group">
+                    <label class="toggle-control">
+                      <input type="checkbox" id="setting-notify-customer" checked>
+                      <span>Notify Customer on ticket events</span>
+                    </label>
+                    <label class="toggle-control">
+                      <input type="checkbox" id="setting-notify-agent" checked>
+                      <span>Notify Assigned Agent on ticket events</span>
+                    </label>
+                    <label class="toggle-control">
+                      <input type="checkbox" id="setting-notify-admins" checked>
+                      <span>Notify Admins and Engineering leads</span>
+                    </label>
+                  </div>
+                  <div class="form-note">
+                    <small>For Gmail, use a 16-character App Password and do not use your normal Gmail password.</small>
+                  </div>
+                </div>
+
+                <div class="settings-card">
+                  <h4>Security Settings & RBAC</h4>
+                    <label class="toggle-control">
+                    <input type="checkbox" id="setting-sso" checked>
+                    <span>Single Sign-On (SSO) active</span>
+                  </label>
+                  <div class="form-group mt-2">
+                    <label>Restricted IP Range whitelist (CIDR)</label>
+                    <input type="text" placeholder="192.168.1.0/24" value="0.0.0.0/0" id="setting-ips">
+                  </div>
+                </div>
+
+                <div class="settings-card">
+                  <h4>Automation & AI Assistant</h4>
+                  <label class="toggle-control">
+                    <input type="checkbox" id="setting-auto-assign" checked>
+                    <span>Auto-ticket assignment routing</span>
+                  </label>
+                  <label class="toggle-control">
+                    <input type="checkbox" id="setting-ai-classify" checked>
+                    <span>Enable AI ticket classification</span>
+                  </label>
+                  <label class="toggle-control">
+                    <input type="checkbox" id="setting-ai-bot" checked>
+                    <span>Enable AI Chatbot widget overlay</span>
+                  </label>
+                  <label class="toggle-control">
+                    <input type="checkbox" id="setting-sentiment" checked>
+                    <span>Run real-time ticket sentiment analysis</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 8. ADMIN AUDIT TRAILS VIEW -->
+        <section class="content-view" id="view-admin-audit-logs">
+          <div class="view-header">
+            <h2>Audit Trails & Activity Logs</h2>
+            <p>System activity log tracking for security compliance. Monitor role activations, policy changes, and ticket escalations.</p>
+          </div>
+
+          <div class="filters-bar">
+            <div class="filter-group">
+              <label for="audit-filter-action">Action Type:</label>
+              <select id="audit-filter-action">
+                <option value="All">All Actions</option>
+                <option value="LOGIN">User Logins</option>
+                <option value="TICKET_CREATE">Ticket Creation</option>
+                <option value="SLA_BREACH">SLA Breach Alerts</option>
+                <option value="ROLE_CHANGE">Role Changes</option>
+                <option value="STATUS_CHANGE">Ticket Updates</option>
+              </select>
+            </div>
+            <div class="filter-group-search">
+              <input type="text" id="audit-logs-search" placeholder="Search audit logs...">
+            </div>
+          </div>
+
+          <div class="card-table-container">
+            <table class="data-table" id="admin-audit-table">
+              <thead>
+                <tr>
+                  <th>Timestamp</th>
+                  <th>User</th>
+                  <th>Action</th>
+                  <th>IP Address</th>
+                  <th>System Details</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Loaded dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+  <!-- TICKET DETAIL MODAL -->
+  <div class="modal-overlay" id="ticket-detail-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="header-left">
+          <span class="modal-ticket-id" id="modal-ticket-number">#TKT-1001</span>
+          <span class="badge" id="modal-ticket-status">In Progress</span>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn">&times;</button>
+      </div>
+
+      <div class="modal-body scrollable">
+        <div class="modal-split">
+          
+          <!-- Left side: Detail Content -->
+          <div class="modal-main-col">
+            <h2 id="modal-ticket-subject">Loading Subject...</h2>
+            <div class="ticket-meta-strip">
+              <div class="meta-item">
+                <span class="meta-label">Customer:</span>
+                <span class="meta-val" id="modal-ticket-customer">Sarah Jenkins</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Assigned Agent:</span>
+                <span class="meta-val" id="modal-ticket-agent">Unassigned</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Sentiment:</span>
+                <span class="meta-val" id="modal-ticket-sentiment">Neutral</span>
+              </div>
+            </div>
+
+            <div class="ticket-description-box">
+              <h4>Description</h4>
+              <p id="modal-ticket-desc">Loading detailed description...</p>
+              
+              <!-- Attachments display -->
+              <div id="modal-attachments-section" class="modal-attachments" style="display:none">
+                <h5>Attachments</h5>
+                <div class="attachments-list" id="modal-attachments-list"></div>
+              </div>
+            </div>
+
+            <!-- Comments and Notes container -->
+            <div class="comments-section">
+              <div class="comments-tabs">
+                <button class="comments-tab-btn active" id="btn-tab-comments">Public Comments</button>
+                <button class="comments-tab-btn" id="btn-tab-notes">Internal Agent Notes</button>
+              </div>
+
+              <!-- Public Comments List -->
+              <div class="tab-pane active" id="pane-comments">
+                <div class="comments-feed" id="modal-comments-feed">
+                  <!-- Dynamic comments load -->
+                </div>
+                
+                <div class="comment-input-area">
+                  <div class="mention-autocomplete" id="mention-autocomplete-list"></div>
+                  <textarea id="comment-textarea" placeholder="Add a public response... Use @username to mention."></textarea>
+                  <div class="comment-cc-row">
+                    <label for="comment-cc-input">CC additional recipients</label>
+                    <input type="text" id="comment-cc-input" placeholder="engineer@example.com, devlead@example.com">
+                  </div>
+                  <div class="comment-actions">
+                    <div class="channel-notifier">
+                      <label><input type="checkbox" id="chk-notify-email" checked> Email Notification</label>
+                      <label><input type="checkbox" id="chk-notify-sms"> SMS Notification</label>
+                    </div>
+                    <button class="btn btn-primary btn-sm" id="btn-submit-comment">Post Comment</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Internal Agent Notes List -->
+              <div class="tab-pane" id="pane-notes">
+                <div class="notes-feed" id="modal-notes-feed">
+                  <!-- Dynamic internal notes load -->
+                </div>
+                
+                <div class="comment-input-area">
+                  <textarea id="note-textarea" placeholder="Write an internal note. Only visible to support agents and admins..."></textarea>
+                  <div class="comment-actions">
+                    <span class="note-disclaimer"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Secure internal team note</span>
+                    <button class="btn btn-warning btn-sm" id="btn-submit-note">Post Internal Note</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right side: Sidebar Info & Actions -->
+          <div class="modal-side-col">
+            
+            <!-- SLA Box -->
+            <div class="side-widget sla-widget" id="modal-sla-widget">
+              <h4>Response Target SLA</h4>
+              <div class="sla-countdown-timer warning" id="modal-sla-countdown">00h 14m 22s</div>
+              <p class="sla-status-desc" id="modal-sla-status-text">First Response Goal: 1 hour</p>
+            </div>
+
+            <!-- Settings / Actions widget -->
+            <div class="side-widget actions-widget">
+              <h4>Control Matrix</h4>
+              
+              <div class="form-group">
+                <label for="modal-change-status">Modify Status</label>
+                <select id="modal-change-status" class="input-sm">
+                  <option value="Open">Open</option>
+                  <option value="Assigned">Assigned</option>
+                  <option value="In Progress">In Progress</option>
+                  <option value="Pending Customer Response">Pending Customer</option>
+                  <option value="Resolved">Resolved</option>
+                  <option value="Closed">Closed</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="modal-change-priority">Priority</label>
+                <select id="modal-change-priority" class="input-sm">
+                  <option value="Low">Low</option>
+                  <option value="Medium">Medium</option>
+                  <option value="High">High</option>
+                  <option value="Critical">Critical</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="modal-change-agent">Assign Agent</label>
+                <select id="modal-change-agent" class="input-sm">
+                  <option value="">Unassigned</option>
+                  <option value="Agent Smith">Agent Smith</option>
+                  <option value="Agent Miller">Agent Miller</option>
+                  <option value="Agent Davis">Agent Davis</option>
+                </select>
+              </div>
+
+              <!-- Reopen closed ticket button -->
+              <button class="btn btn-secondary btn-block btn-sm" id="btn-modal-reopen" style="display:none">Reopen Ticket</button>
+
+              <hr>
+              
+              <!-- Timeline/History widget -->
+              <div class="ticket-history-widget">
+                <h5>Activity Timeline</h5>
+                <div class="history-timeline" id="modal-ticket-timeline">
+                  <!-- Loaded dynamically -->
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CUSTOMER FEEDBACK / NPS MODAL (triggered when resolving/closing) -->
+  <div class="modal-overlay" id="feedback-modal">
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h3>Post-Resolution Feedback</h3>
+        <button class="modal-close-btn" id="feedback-modal-close-btn">&times;</button>
+      </div>
+      <div class="modal-body text-center">
+        <p>Your issue has been marked as **Resolved**. Please help us improve by rating your experience.</p>
+        
+        <!-- Star Rating -->
+        <div class="star-rating-container">
+          <span class="star" data-rating="1">&#9733;</span>
+          <span class="star" data-rating="2">&#9733;</span>
+          <span class="star" data-rating="3">&#9733;</span>
+          <span class="star" data-rating="4">&#9733;</span>
+          <span class="star" data-rating="5">&#9733;</span>
+        </div>
+        <p class="star-rating-label" id="star-rating-text">Select rating</p>
+
+        <!-- NPS score -->
+        <div class="nps-container">
+          <p class="nps-title">How likely are you to recommend Bridge Things IOT PVT LTD to a colleague? (0 = Not likely, 10 = Very likely)</p>
+          <div class="nps-digits-row">
+            <span class="nps-digit" data-nps="0">0</span>
+            <span class="nps-digit" data-nps="1">1</span>
+            <span class="nps-digit" data-nps="2">2</span>
+            <span class="nps-digit" data-nps="3">3</span>
+            <span class="nps-digit" data-nps="4">4</span>
+            <span class="nps-digit" data-nps="5">5</span>
+            <span class="nps-digit" data-nps="6">6</span>
+            <span class="nps-digit" data-nps="7">7</span>
+            <span class="nps-digit" data-nps="8">8</span>
+            <span class="nps-digit" data-nps="9">9</span>
+            <span class="nps-digit" data-nps="10">10</span>
+          </div>
+        </div>
+
+        <div class="form-group mt-3">
+          <textarea id="feedback-comments" placeholder="Any additional comments? What did we do well or how can we improve?" rows="3"></textarea>
+        </div>
+
+        <button class="btn btn-primary mt-2" id="submit-feedback-btn">Submit Feedback</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOCK INTEGRATION DRAWER (Shows WhatsApp, Slack, Email live events simulation) -->
+  <div class="integration-drawer" id="integration-drawer">
+    <div class="drawer-header">
+      <h4><span class="live-dot"></span> Live Integrations Event Log</h4>
+      <button class="drawer-toggle-btn" id="drawer-toggle-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="integration-logs">
+      <div class="drawer-empty">No integration actions triggered yet. Actions will appear here in real time.</div>
+    </div>
+  </div>
+
+  <!-- FLOATING AI CHATBOT BUTTON & WINDOW -->
+  <div class="chatbot-wrapper">
+    <div class="chatbot-window" id="chatbot-window" style="display:none">
+      <div class="chatbot-header">
+        <div class="chat-agent-info">
+          <div class="chat-avatar">🤖</div>
+          <div>
+            <h4>AeroBot</h4>
+            <span class="chat-status">Active AI Assistant</span>
+          </div>
+        </div>
+        <button id="chatbot-close-btn">&times;</button>
+      </div>
+      <div class="chatbot-messages" id="chatbot-messages">
+        <div class="msg bot-msg">
+          Hello! I'm AeroBot, your AI support agent. Ask me anything, or tell me your issue and I can draft a ticket for you!
+        </div>
+      </div>
+      <div class="chatbot-input-row">
+        <input type="text" id="chatbot-input" placeholder="Type a message...">
+        <button id="chatbot-send-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </div>
+    </div>
+    <button class="chatbot-toggle-btn" id="chatbot-toggle" title="Open AI Chatbot">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    </button>
+  </div>
+
+  <!-- App Main Logic scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
